@@ -518,7 +518,7 @@ view-if: kpd_leader == "Thälmann"
 choose-if: resources >= 1
 subtitle: -1 resources
 unavailable-subtitle: Not enough resources (need 1).
-on-arrival: sapd_candidate = spd_candidate; z_relation -= 2; ddp_relation -= 2; dvp_relation -= 2; hindenburg_angry += 10; ddp_right += 1; dvp_right += 2; ddp_cohesion -= 1; lvp_right += 1; kpd_relation -= 5; workers_sapd += 4*(1-dissent); new_middle_sapd += 4*(1-disent); unemployed_sapd += 2*(1-dissent); workers_kpd -= 4*(1-dissent); new_middle_kpd -= 4*(1-dissent); unemployed_kpd -= 2*(1-dissent);
+on-arrival: sapd_candidate = spd_candidate; z_relation -= 2; ddp_relation -= 2; dvp_relation -= 2; hindenburg_angry += 10; ddp_right += 1; dvp_right += 2; ddp_cohesion -= 1; lvp_right += 1; kpd_relation -= 5; workers_sapd += 4*(1-dissent); new_middle_sapd += 4*(1-dissent); unemployed_sapd += 2*(1-dissent); workers_kpd -= 4*(1-dissent); new_middle_kpd -= 4*(1-dissent); unemployed_kpd -= 2*(1-dissent);
 go-to: r1_menu if round = 0; r2_campaigning if round > 0
 
 The <span style="color: #9B2233;">SAPD</span> now endorses [+ spd_candidate +] in the presidential election, and has immediately started to promote itself as the true <span style="color: #c00000;">communist</span> party, ridiculing the <span style="color: #700000;">KPD</span> for their hypocrisy, accusing them of <span style="color: #700000;">social</span> <span style="color: #7A3C00;">fascism</span>.
